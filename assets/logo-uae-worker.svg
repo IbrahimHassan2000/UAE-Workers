@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-label="BaytCare style house logo">
+  <defs>
+    <linearGradient id="uaeGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0eb06c"/>
+      <stop offset="100%" stop-color="#046e43"/>
+    </linearGradient>
+    <linearGradient id="uaeBlack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#243347"/>
+      <stop offset="100%" stop-color="#050a12"/>
+    </linearGradient>
+    <linearGradient id="uaeRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff1846"/>
+      <stop offset="100%" stop-color="#b10023"/>
+    </linearGradient>
+    <linearGradient id="roofGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbe98b"/>
+      <stop offset="100%" stop-color="#b98700"/>
+    </linearGradient>
+    <linearGradient id="houseBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4fb3"/>
+      <stop offset="100%" stop-color="#04214f"/>
+    </linearGradient>
+    <linearGradient id="windowGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8a8"/>
+      <stop offset="100%" stop-color="#f4c500"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M46 124A80 80 0 0 1 158 40" fill="none" stroke="url(#uaeGreen)" stroke-linecap="round" stroke-width="20"/>
+  <path d="M50 130A70 70 0 0 1 162 46" fill="none" stroke="#ffffff" stroke-linecap="round" stroke-width="13"/>
+  <path d="M57 132A62 62 0 0 1 168 53" fill="none" stroke="url(#uaeBlack)" stroke-linecap="round" stroke-width="12"/>
+  <path d="M168 74A83 83 0 0 1 56 167" fill="none" stroke="url(#uaeRed)" stroke-linecap="round" stroke-width="20"/>
+  <path d="M161 90A66 66 0 0 1 72 161" fill="none" stroke="url(#uaeBlack)" stroke-linecap="round" stroke-width="11"/>
+
+  <path d="M50 128 110 89l22 14v-10h11v18l18 12-51-27-58 35z" fill="url(#roofGold)"/>
+  <path d="M69 126 110 103l39 23v33c-20 12-59 12-80 0z" fill="url(#houseBlue)"/>
+  <rect x="104.5" y="126.5" width="10" height="10" fill="url(#windowGold)"/>
+  <rect x="116.5" y="126.5" width="10" height="10" fill="url(#windowGold)"/>
+  <rect x="104.5" y="138.5" width="10" height="10" fill="url(#windowGold)"/>
+  <rect x="116.5" y="138.5" width="10" height="10" fill="url(#windowGold)"/>
+
+  <path d="m167 44 2.9 6.9 7.5 2.7-7.5 2.7-2.9 6.9-2.9-6.9-7.5-2.7 7.5-2.7z" fill="#ffda45"/>
+  <path d="m156 57 1.9 4.5 4.8 1.7-4.8 1.8-1.9 4.4-1.9-4.4-4.8-1.8 4.8-1.7z" fill="#ffda45"/>
+  <path d="m180 63 2.2 5.2 5.7 2.1-5.7 2-2.2 5.3-2.1-5.3-5.8-2 5.8-2.1z" fill="#ffda45"/>
+</svg>

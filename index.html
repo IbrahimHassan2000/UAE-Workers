@@ -1,0 +1,320 @@
+﻿<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Browse trusted home service professionals across all seven Emirates with direct Call and WhatsApp actions."
+  >
+  <title>UAE Home services | Home Maintenance Directory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <div class="announcement-bar" id="announcementBar">
+      <div class="container announcement-inner">
+        <p data-i18n="announcementText">Find trusted home service contacts across all Emirates</p>
+        <button
+          class="announcement-close"
+          id="dismissAnnouncement"
+          type="button"
+          aria-label="Dismiss announcement"
+          data-i18n-aria-label="closeAnnouncement"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+    </div>
+
+    <header class="site-header is-over-hero">
+      <div class="container header-inner">
+        <a class="brand" href="#home" aria-label="UAE Home services home" data-i18n-aria-label="brandHome">
+          <span class="brand-mark" aria-hidden="true">
+            <img src="assets/logo-uae-worker.svg" alt="">
+          </span>
+          <span class="brand-copy">
+            <strong data-i18n="brandTitle">UAE Home services</strong>
+            <small data-i18n="brandSubtitle">Premium home services directory</small>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="siteNav"
+          aria-label="Toggle navigation"
+          data-i18n-aria-label="toggleNavigation"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+          <a href="#home" data-i18n="navHome">Home</a>
+          <a href="#emirates" data-i18n="navEmirates">Emirates</a>
+          <a href="#services" data-i18n="navServices">Services</a>
+          <a href="#faq" data-i18n="navFaq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher" role="group" aria-label="Language switcher">
+            <button class="lang-button is-active" id="langEn" type="button" data-lang="en">EN</button>
+            <button class="lang-button" id="langAr" type="button" data-lang="ar">AR</button>
+          </div>
+
+          <button class="utility-button" id="themeToggle" type="button" aria-label="Toggle theme">
+            <span class="utility-icon" id="themeToggleIcon" aria-hidden="true">◐</span>
+            <span id="themeToggleText" data-i18n="darkMode">Dark Mode</span>
+          </button>
+
+          <a class="btn btn-primary header-cta" href="#emirates" data-i18n="browseNow">Browse Emirates</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow" data-i18n="heroEyebrow">UAE Home Services Directory</span>
+            <h1 data-i18n="heroTitle">Find trusted home service professionals across the UAE.</h1>
+            <p class="hero-text" data-i18n="heroText">
+              Choose an Emirate, review available services, then contact providers by call or WhatsApp when needed.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary hero-cta-main" href="#emirates" data-i18n="exploreEmirates">Browse Emirates</a>
+              <a class="btn btn-secondary hero-cta-alt" href="#services" data-i18n="viewServices">Explore Services</a>
+            </div>
+
+            <div class="hero-stats" id="heroStats" aria-label="Directory statistics"></div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-card">
+              <div class="hero-image-glow hero-image-glow-one" aria-hidden="true"></div>
+              <div class="hero-image-glow hero-image-glow-two" aria-hidden="true"></div>
+
+              <img
+                class="hero-image"
+                id="heroImage"
+                src="assets/images/hero/hero-home-services.jpg"
+                alt="Home service workers arriving at a residential property"
+                loading="eager"
+                decoding="async"
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="directory section" id="emirates">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="eyebrow" data-i18n="directoryEyebrow">Browse By Emirate</span>
+              <h2 data-i18n="directoryTitle">Choose an Emirate to browse available services.</h2>
+            </div>
+          </div>
+
+          <div class="directory-panel">
+            <div class="directory-toolbar">
+              <div class="search-panel">
+                <label class="search-field" for="searchInput">
+                  <span data-i18n="searchLabel">Search by profession or Emirate</span>
+                  <div class="search-input-wrap">
+                    <span class="search-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"></circle>
+                        <path d="M20 20L16.65 16.65" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                      </svg>
+                    </span>
+
+                    <input
+                      id="searchInput"
+                      type="search"
+                      autocomplete="off"
+                      placeholder="Search Dubai, Plumber, Locksmith..."
+                      data-i18n-placeholder="searchPlaceholder"
+                    >
+
+                    <button class="clear-inline-button" id="inlineClearSearch" type="button" data-i18n="clearSearch">
+                      Clear
+                    </button>
+                  </div>
+                </label>
+
+                <p class="search-tip" data-i18n="searchHint">
+                  Search instantly by Emirate name or service profession.
+                </p>
+              </div>
+            </div>
+
+            <div class="results-meta">
+              <p id="resultsSummary">Loading directory...</p>
+              <button class="text-button" id="clearSearch" type="button" data-i18n="clearSearch">Clear search</button>
+            </div>
+
+            <div class="emirate-tabs emirate-tabs--directory" id="emirateTabs" role="tablist" aria-label="Emirates"></div>
+            <div class="services-grid" id="servicesGrid" aria-live="polite" hidden></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="guide section" id="services">
+        <div class="container">
+          <div class="guide-compact">
+            <span class="eyebrow" data-i18n="guideEyebrow">How To Use The Directory</span>
+            <p class="guide-compact-text" data-i18n="guideText">
+              Choose an Emirate, browse services, then open contacts for Call or WhatsApp when needed.
+            </p>
+            <ol class="guide-mini-list">
+              <li class="guide-mini-step">
+                <span class="guide-mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s6-5.3 6-10a6 6 0 10-12 0c0 4.7 6 10 6 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                    <circle cx="12" cy="11" r="2.2" stroke="currentColor" stroke-width="1.8"></circle>
+                  </svg>
+                </span>
+                <span class="guide-mini-label" data-i18n="guideStepOneTitle">Choose Emirate</span>
+              </li>
+              <li class="guide-mini-step">
+                <span class="guide-mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M9 5h10M9 12h10M9 19h10M4 5h1M4 12h1M4 19h1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path>
+                  </svg>
+                </span>
+                <span class="guide-mini-label" data-i18n="guideStepTwoTitle">Browse Services</span>
+              </li>
+              <li class="guide-mini-step">
+                <span class="guide-mini-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M6.6 4h2.8l1.2 3.4-1.8 1.7a14.2 14.2 0 006 6l1.7-1.8L20 14.5V17a2 2 0 01-2.2 2A14.8 14.8 0 015 6.2 2 2 0 016.6 4z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                  </svg>
+                </span>
+                <span class="guide-mini-label" data-i18n="guideStepThreeTitle">Open Contacts</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section" id="faq">
+        <div class="container">
+          <div class="section-header faq-header">
+            <div>
+              <span class="eyebrow" data-i18n="faqEyebrow">FAQ</span>
+              <h2 data-i18n="faqTitle">Common questions before contacting a service provider.</h2>
+            </div>
+          </div>
+
+          <div class="faq-grid">
+            <details class="faq-item" open>
+              <summary data-i18n="faqQ1">How do I find service contacts in a specific Emirate?</summary>
+              <p data-i18n="faqA1">Go to the Emirates section, choose your Emirate card, and the service contacts for that Emirate will open in the popup.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary data-i18n="faqQ2">Do all Emirates have the same service categories?</summary>
+              <p data-i18n="faqA2">Yes. Each Emirate includes the same core maintenance categories so browsing stays consistent.</p>
+            </details>
+
+            <details class="faq-item">
+              <summary data-i18n="faqQ3">How can I call or send WhatsApp quickly?</summary>
+              <p data-i18n="faqA3">Inside the popup, use the Call button for direct phone dialing or WhatsApp to open a ready chat with the service provider.</p>
+            </details>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="directory-modal" id="contactModal" hidden>
+      <div class="directory-modal__backdrop" data-close-modal="true"></div>
+      <div
+        class="directory-modal__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-describedby="modalText"
+      >
+        <button
+          class="directory-modal__close"
+          id="closeModal"
+          type="button"
+          aria-label="Close contact modal"
+          data-i18n-aria-label="closeModal"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="directory-modal__header">
+          <span class="eyebrow" id="modalEyebrow"></span>
+          <h2 id="modalTitle"></h2>
+          <p id="modalText"></p>
+        </div>
+
+        <div class="directory-modal__layout">
+          <section class="directory-modal__services-pane" id="modalServicesPane" aria-labelledby="modalServicesLabel">
+            <div class="directory-modal__section-head">
+              <span class="directory-modal__section-label" id="modalServicesLabel"></span>
+            </div>
+            <div class="directory-modal__grid" id="modalGrid"></div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer" id="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand footer-brand-link" href="#home" aria-label="UAE Home services home" data-i18n-aria-label="brandHome">
+            <span class="brand-mark" aria-hidden="true">
+              <img src="assets/logo-uae-worker.svg" alt="" loading="lazy" decoding="async">
+            </span>
+            <span class="brand-copy">
+              <strong data-i18n="brandTitle">UAE Home services</strong>
+              <small data-i18n="footerBrandSubtitle">Home maintenance directory across all Emirates</small>
+            </span>
+          </a>
+          <p data-i18n="footerDescription">
+            A clean UAE services directory for browsing trusted maintenance contacts by Emirate and profession with
+            fast direct actions.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3 data-i18n="quickLinks">Quick Links</h3>
+          <a href="#home" data-i18n="navHome">Home</a>
+          <a href="#emirates" data-i18n="navEmirates">Emirates</a>
+          <a href="#services" data-i18n="navServices">Services</a>
+          <a href="#faq" data-i18n="navFaq">FAQ</a>
+        </div>
+
+        <div class="footer-links">
+          <h3 data-i18n="coverage">Coverage</h3>
+          <div class="coverage-list" id="footerCoverageList"></div>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p id="footerCopyright">&copy; 2026 UAE Home services. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <noscript>
+    <div class="noscript-banner">
+      JavaScript is required to render the service directory and filtering experience.
+    </div>
+  </noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
